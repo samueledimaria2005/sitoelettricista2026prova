@@ -1,132 +1,257 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Elite Volt | Eccellenza Elettrica</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elite Volt — Impianti Elettrici d'Eccellenza</title>
+<meta name="description" content="Impianti elettrici civili e industriali. Domotica smart, quadri elettrici, pronto intervento 24/7. Elettricisti certificati.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <nav>
-            <div class="logo">ELITE<span>VOLT</span></div>
-            <ul>
-                <li><a href="#servizi">Servizi</a></li>
-                <li><a href="#contatti" class="btn-nav">Contattaci</a></li>
-            </ul>
-        </nav>
-    </header>
+<!-- NAV -->
+<nav id="nav">
+  <a class="logo" href="#"><span>ELITE</span>VOLT</a>
+  <ul class="nav-links">
+    <li><a href="#servizi">Servizi</a></li>
+    <li><a href="#lavori">Lavori</a></li>
+    <li><a href="#pronto">24/7</a></li>
+    <li><a href="#contatti">Contatti</a></li>
+    <li><a href="tel:+393331234567" class="nav-cta"><i class="fas fa-bolt"></i> Emergenza</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger"><span></span><span></span></button>
+</nav>
 
-    <section class="hero">
-        <div class="hero-content">
-            <span class="badge">Professionalità & Sicurezza</span>
-            <h1>L'elettricità, <br>definita con precisione.</h1>
-            <p>Sistemi avanzati per residenze di lusso e realtà industriali.</p>
-            <div class="hero-btns">
-                <a href="#servizi" class="btn-primary">I Nostri Servizi</a>
-                <a href="#contatti" class="btn-outline">Richiedi un Sopralluogo</a>
-            </div>
+<div class="mobile-menu" id="mobile-menu">
+  <button class="mob-close" id="mob-close"><i class="fas fa-times"></i></button>
+  <ul>
+    <li><a href="#servizi">Servizi</a></li>
+    <li><a href="#lavori">Lavori</a></li>
+    <li><a href="#pronto">Pronto Intervento</a></li>
+    <li><a href="#contatti">Contatti</a></li>
+    <li><a href="tel:+393331234567" class="mob-sos"><i class="fas fa-bolt"></i> Emergenza</a></li>
+  </ul>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg-grid" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-chip"><span class="chip-icon"><i class="fas fa-bolt"></i></span> Pronto intervento 24/7</div>
+      <h1>L'elettricità,<br>definita con<br><em>precisione.</em></h1>
+      <p class="hero-sub">Impianti avanzati per residenze, uffici e industria. Domotica, quadri elettrici, illuminazione LED. Tutto certificato e garantito.</p>
+      <div class="hero-actions">
+        <a href="#contatti" class="btn-yellow">Richiedi sopralluogo</a>
+        <a href="tel:+393331234567" class="btn-sos"><i class="fas fa-phone"></i> SOS Elettricista</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-img-main">
+        <img src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=700&q=80" alt="Impianto domotico" loading="lazy">
+        <div class="img-label"><i class="fas fa-home"></i> Impianto Smart Home</div>
+      </div>
+      <div class="hero-img-row">
+        <div class="hero-img-sm"><img src="https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=400&q=80" alt="LED" loading="lazy"><span>LED Design</span></div>
+        <div class="hero-img-sm"><img src="https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&w=400&q=80" alt="Quadro" loading="lazy"><span>Quadri Elettrici</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="hs-item"><strong>15+</strong><span>Anni di esperienza</span></div>
+    <div class="hs-sep"></div>
+    <div class="hs-item"><strong>800+</strong><span>Impianti realizzati</span></div>
+    <div class="hs-sep"></div>
+    <div class="hs-item"><strong>24/7</strong><span>Reperibilità</span></div>
+    <div class="hs-sep"></div>
+    <div class="hs-item"><strong>100%</strong><span>Lavori certificati</span></div>
+  </div>
+</section>
+
+<!-- PRONTO INTERVENTO -->
+<section id="pronto" class="pronto">
+  <div class="pronto-inner">
+    <div class="pronto-text">
+      <div class="pronto-icon"><i class="fas fa-bolt"></i></div>
+      <div>
+        <h3>Emergenza elettrica? Siamo operativi ora.</h3>
+        <p>Guasti, blackout, cortocircuiti, impianti fuori norma. Interveniamo 7 giorni su 7, incluse festività.</p>
+      </div>
+    </div>
+    <div class="pronto-actions">
+      <a href="tel:+393331234567" class="pronto-call"><i class="fas fa-phone-volume"></i> 333 123 4567</a>
+      <a href="https://wa.me/393331234567" class="pronto-wa" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIZI -->
+<section id="servizi" class="servizi">
+  <div class="section-head">
+    <p class="eyebrow">Cosa facciamo</p>
+    <h2>Servizi Specialistici</h2>
+  </div>
+  <div class="servizi-grid">
+    <div class="serv-card reveal">
+      <div class="serv-num">01</div>
+      <div class="serv-icon-wrap"><i class="fas fa-house-signal"></i></div>
+      <h3>Impianti Smart Home</h3>
+      <p>Domotica avanzata per il controllo totale di luci, tapparelle, riscaldamento, sicurezza e irrigazione. Compatibile con Alexa, Google e Apple HomeKit.</p>
+      <div class="serv-tags"><span>KNX / Z-Wave</span><span>Controllo vocale</span><span>App dedicata</span></div>
+    </div>
+    <div class="serv-card reveal">
+      <div class="serv-num">02</div>
+      <div class="serv-icon-wrap"><i class="fas fa-industry"></i></div>
+      <h3>Settore Industriale</h3>
+      <p>Progettazione, installazione e manutenzione di quadri elettrici industriali, automazione, impianti a bassa e media tensione per capannoni e strutture commerciali.</p>
+      <div class="serv-tags"><span>Quadri MT/BT</span><span>Automazione</span><span>CEI 64-8</span></div>
+    </div>
+    <div class="serv-card reveal">
+      <div class="serv-num">03</div>
+      <div class="serv-icon-wrap"><i class="fas fa-lightbulb"></i></div>
+      <h3>Illuminazione LED</h3>
+      <p>Progettazione illuminotecnica e installazione sistemi LED per interni ed esterni. Risparmio energetico fino al 70%, luce su misura per ogni ambiente.</p>
+      <div class="serv-tags"><span>LED professionale</span><span>Dimmer</span><span>Classe A+++</span></div>
+    </div>
+    <div class="serv-card reveal">
+      <div class="serv-num">04</div>
+      <div class="serv-icon-wrap"><i class="fas fa-plug-circle-bolt"></i></div>
+      <h3>Impianti Civili</h3>
+      <p>Rifacimento completo di impianti elettrici, messa a norma CEI, posa cavi, punti luce, prese, fotovoltaico residenziale e colonnine EV per auto elettriche.</p>
+      <div class="serv-tags"><span>Messa a norma</span><span>Fotovoltaico</span><span>Colonnine EV</span></div>
+    </div>
+    <div class="serv-card reveal">
+      <div class="serv-num">05</div>
+      <div class="serv-icon-wrap"><i class="fas fa-shield-halved"></i></div>
+      <h3>Antifurti & Sicurezza</h3>
+      <p>Installazione sistemi di videosorveglianza TVCC, allarmi perimetrali, controllo accessi e citofoni video IP. Assistenza da remoto inclusa.</p>
+      <div class="serv-tags"><span>TVCC IP</span><span>Allarmi</span><span>Controllo accessi</span></div>
+    </div>
+    <div class="serv-card reveal">
+      <div class="serv-num">06</div>
+      <div class="serv-icon-wrap"><i class="fas fa-clock-rotate-left"></i></div>
+      <h3>Manutenzione & Verifiche</h3>
+      <p>Verifiche periodiche obbligatorie, check conformità impianti, sostituzione quadri obsoleti, test differenziali e certificazioni per locazioni e vendite immobiliari.</p>
+      <div class="serv-tags"><span>Verifiche CEI</span><span>Dichiarazione conformità</span><span>Check locazioni</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- LAVORI -->
+<section id="lavori" class="lavori">
+  <div class="section-head">
+    <p class="eyebrow">Portfolio</p>
+    <h2>I Nostri Lavori</h2>
+  </div>
+  <div class="lavori-grid">
+    <div class="lav-item reveal">
+      <img src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=700&q=80" alt="Domotica" loading="lazy">
+      <div class="lav-info">
+        <span class="lav-cat">Smart Home</span>
+        <h4>Villa privata — Domotica completa</h4>
+        <p>Integrazione KNX su 4 piani, 120 punti luce, automazione totale.</p>
+      </div>
+    </div>
+    <div class="lav-item reveal">
+      <img src="https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=700&q=80" alt="LED" loading="lazy">
+      <div class="lav-info">
+        <span class="lav-cat">Illuminazione</span>
+        <h4>Showroom — Illuminazione LED design</h4>
+        <p>Progetto illuminotecnico con sistema di dimming centralizzato.</p>
+      </div>
+    </div>
+    <div class="lav-item reveal">
+      <img src="https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&w=700&q=80" alt="Quadro industriale" loading="lazy">
+      <div class="lav-info">
+        <span class="lav-cat">Industriale</span>
+        <h4>Capannone — Quadro MT/BT</h4>
+        <p>Progettazione e installazione quadro di media tensione per impianto produttivo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATTI -->
+<section id="contatti" class="contatti">
+  <div class="cont-inner">
+    <div class="cont-left reveal">
+      <p class="eyebrow">Inizia il progetto</p>
+      <h2>Richiedi un<br>sopralluogo.</h2>
+      <p>Il sopralluogo è sempre gratuito e senza impegno. Veniamo da te, valutiamo e ti presentiamo un preventivo dettagliato entro 24 ore.</p>
+      <div class="cont-cards">
+        <a href="tel:+393331234567" class="cc"><div class="cc-i"><i class="fas fa-phone"></i></div><div><strong>333 123 4567</strong><span>Lun–Sab 7:00–20:00 · Dom reperibilità</span></div></a>
+        <a href="mailto:info@elitevolt.it" class="cc"><div class="cc-i"><i class="fas fa-envelope"></i></div><div><strong>info@elitevolt.it</strong><span>Risposta entro 24h</span></div></a>
+        <a href="https://wa.me/393331234567" class="cc" target="_blank"><div class="cc-i wa"><i class="fab fa-whatsapp"></i></div><div><strong>WhatsApp</strong><span>Risposta immediata</span></div></a>
+      </div>
+      <div class="social-row">
+        <a href="#" class="soc"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="soc"><i class="fab fa-linkedin"></i></a>
+      </div>
+      <p class="zona"><i class="fas fa-map-marker-alt"></i> Via Roma 123, Milano (MI)</p>
+    </div>
+    <div class="cont-right reveal">
+      <form id="contact-form">
+        <h3>Richiesta sopralluogo gratuito</h3>
+        <div class="f-row">
+          <div class="f-field"><label>Nome</label><input type="text" placeholder="Il tuo nome" required></div>
+          <div class="f-field"><label>Telefono</label><input type="tel" placeholder="+39 …" required></div>
         </div>
-    </section>
-
-    <section id="servizi" class="services">
-        <div class="container">
-            <h2 class="section-title">Servizi Specialistici</h2>
-            <div class="services-grid">
-                <div class="service-card reveal">
-                    <h3>⚡ Impianti Smart</h3>
-                    <p>Domotica avanzata per il controllo totale della tua abitazione.</p>
-                </div>
-                <div class="service-card reveal">
-                    <h3>🏗️ Settore Industriale</h3>
-                    <p>Progettazione e manutenzione di quadri elettrici complessi.</p>
-                </div>
-                <div class="service-card reveal">
-                    <h3>🔌 Pronto Intervento</h3>
-                    <p>Assistenza rapida 24/7 per ogni emergenza elettrica.</p>
-                </div>
-            </div>
+        <div class="f-field"><label>Email</label><input type="email" placeholder="La tua email"></div>
+        <div class="f-field">
+          <label>Tipo di intervento</label>
+          <select required>
+            <option value="" disabled selected>Seleziona</option>
+            <option>Smart Home / Domotica</option>
+            <option>Impianto civile / messa a norma</option>
+            <option>Illuminazione LED</option>
+            <option>Impianto industriale</option>
+            <option>Antifurto / Videosorveglianza</option>
+            <option>Fotovoltaico / Colonnina EV</option>
+            <option>Pronto intervento</option>
+            <option>Altro</option>
+          </select>
         </div>
-    </section>
+        <div class="f-field"><label>Note <span class="opt">(opzionale)</span></label><textarea rows="3" placeholder="Descrivi brevemente il progetto o il problema…"></textarea></div>
+        <div class="f-field"><label class="chk"><input type="checkbox" required> Accetto la <a href="#">privacy policy</a></label></div>
+        <button type="submit" class="btn-submit"><i class="fas fa-paper-plane"></i> Invia richiesta</button>
+      </form>
+    </div>
+  </div>
+</section>
 
-    <section id="progetti" class="portfolio-section reveal">
-        <div class="container">
-            <h2 class="section-title">I Nostri Lavori</h2>
-            <div class="portfolio-grid">
-                <div class="portfolio-item">
-                    <img src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&q=80&w=800" alt="Impianto Domotico">
-                    <div class="overlay"><span>Domotica Smart</span></div>
-                </div>
-                <div class="portfolio-item">
-                    <img src="https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&q=80&w=800" alt="Illuminazione Design">
-                    <div class="overlay"><span>Illuminazione LED</span></div>
-                </div>
-                <div class="portfolio-item">
-                    <img src="https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&q=80&w=800" alt="Quadro Elettrico">
-                    <div class="overlay"><span>Sistemi Industriali</span></div>
-                </div>
-            </div>
-        </div>
-    </section>
-    
-    <section id="contatti" class="contact-section">
-        <div class="container">
-            <h2 class="section-title reveal">Inizia il tuo Progetto</h2>
-            <div class="contact-wrapper">
-                
-                <div class="contact-info">
-                    <div class="info-item">
-                        <span>📍</span>
-                        <p>Via Roma 123, Milano (MI)</p>
-                    </div>
-                    <div class="info-item">
-                        <span>📞</span>
-                        <p><a href="tel:+393331234567">+39 333 123 4567</a></p>
-                    </div>
-                    <div class="info-item">
-                        <span>✉️</span>
-                        <p>info@elitevolt.it</p>
-                    </div>
-                    <div class="social-links">
-                        <p>Seguici su Instagram e LinkedIn per vedere i nostri cantieri.</p>
-                    </div>
-                </div>
+<!-- FOOTER -->
+<footer>
+  <div class="foot-inner">
+    <div>
+      <p class="foot-logo"><span>ELITE</span>VOLT</p>
+      <p class="foot-sub">Impianti Elettrici · Milano e Provincia</p>
+      <p class="foot-sub">P.IVA 0123456789</p>
+    </div>
+    <div class="foot-links">
+      <a href="#servizi">Servizi</a>
+      <a href="#lavori">Lavori</a>
+      <a href="#pronto">Pronto Intervento</a>
+      <a href="#contatti">Contatti</a>
+    </div>
+    <div class="foot-contacts">
+      <a href="tel:+393331234567"><i class="fas fa-phone"></i> 333 123 4567</a>
+      <a href="mailto:info@elitevolt.it"><i class="fas fa-envelope"></i> info@elitevolt.it</a>
+      <div class="foot-social">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <p>&copy; 2026 Elite Volt — Tutti i diritti riservati</p>
+    <p>Sito realizzato da <a href="#">Samuele Di Maria</a></p>
+  </div>
+</footer>
 
-                <form class="contact-form reveal">
-                    <div class="form-group">
-                        <input type="text" placeholder="Nome Completo" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="email" placeholder="La tua Email" required>
-                    </div>
-                    <div class="form-group">
-                        <textarea placeholder="Descrivi brevemente l'intervento (es. Rifacimento impianto villa)" rows="5" required></textarea>
-                    </div>
-                    <button type="submit" class="btn-primary full-width">Invia Richiesta</button>
-                </form>
+<a href="tel:+393331234567" class="sos-float" aria-label="Emergenza"><i class="fas fa-bolt"></i></a>
 
-            </div>
-        </div>
-    </section>
-
-   <footer>
-        <p>&copy; 2026 ELITE VOLT - Impianti Elettrici d'Eccellenza. P.IVA 0123456789</p>
-    </footer>
-
-    <script>
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach((entry) => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('active');
-                }
-            });
-        }, { threshold: 0.1 });
-
-        const revealElements = document.querySelectorAll('.reveal');
-        revealElements.forEach((el) => observer.observe(el));
-    </script>
-
+<script src="script.js"></script>
 </body>
 </html>
